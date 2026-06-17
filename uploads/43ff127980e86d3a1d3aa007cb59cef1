@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="document">
+	<name>Mapa sem título</name>
+	<gx:CascadingStyle kml:id="__managed_style_52B7AF30963F3E3D275F">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_468DA1058E3F3E3D275F">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_31DC35EC3C3F3E3D275F">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_468DA1058E3F3E3D275F</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_52B7AF30963F3E3D275F</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0B6C09025E3F3E3D275C">
+		<name>Cobertura Netiz</name>
+		<LookAt>
+			<longitude>-37.02095391062177</longitude>
+			<latitude>-10.89489123438858</latitude>
+			<altitude>-7.246792612334295</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>53258.85102256201</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_31DC35EC3C3F3E3D275F</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-37.10295682154121,-10.86702337643042,0 -37.1472041982671,-10.94515872587694,0 -37.08833260422158,-11.04850592700031,0 -37.03158310933382,-10.9767338270133,0 -37.04315364363801,-10.94986500674796,0 -37.04287145402647,-10.92715066567747,0 -37.04795089601198,-10.89609754442916,0 -37.02998319011936,-10.85637205843135,0 -37.03025947672392,-10.83949998459083,0 -37.06438682457831,-10.82120166504459,0 -37.08584399133979,-10.82283521677091,0 -37.10295682154121,-10.86702337643042,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+</Document>
+</kml>
