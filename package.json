@@ -15,7 +15,7 @@
     "helmet": "^8.1.0",
     "multer": "^2.1.1",
     "point-in-polygon": "^1.1.0",
-    "sqlite3": "^6.0.1"
+    "sqlite3": "^5.1.7"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
